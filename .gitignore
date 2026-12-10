@@ -1,0 +1,35 @@
+# Database credentials
+database.inc.php
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Debug and log files
+debug_log.txt
+*.log
+
+# Database testing files
+testdb.php
+contact.php
+
+
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+
+# Dependencies (if used in future)
+node_modules/
+vendor/

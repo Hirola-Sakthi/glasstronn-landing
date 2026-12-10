@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# AI-readable site summary: https://glasstronn.com/llms.txt
