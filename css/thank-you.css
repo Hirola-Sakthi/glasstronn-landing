@@ -1,0 +1,116 @@
+.thank-you-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    margin: 0;
+    background: #fafafa;
+    color: #21273d;
+    font-family: "Montserrat", sans-serif;
+}
+
+.thank-you-header {
+    display: flex;
+    width: min(calc(100% - 48px), 1180px);
+    min-height: 88px;
+    margin: 0 auto;
+    align-items: center;
+    border-bottom: 1px solid #e8e8ea;
+}
+
+.thank-you-brand img { width: 160px; }
+
+.thank-you-main {
+    display: grid;
+    place-items: center;
+    padding: 64px 24px;
+}
+
+.thank-you-card {
+    width: min(100%, 620px);
+    padding: 68px 56px;
+    border: 1px solid #e8e8ea;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 18px 50px rgba(33, 39, 61, .07);
+    text-align: center;
+}
+
+.confirmation-mark {
+    display: grid;
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 26px;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(222, 5, 138, .08);
+}
+
+.confirmation-mark svg {
+    width: 31px;
+    fill: none;
+    stroke: #de058a;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+.thank-you-eyebrow {
+    margin-bottom: 12px;
+    color: #de058a;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+.thank-you-card h1 {
+    margin-bottom: 18px;
+    color: #21273d;
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(40px, 6vw, 58px);
+    font-weight: 700;
+    letter-spacing: -.045em;
+}
+
+.thank-you-lead {
+    max-width: 470px;
+    margin: 0 auto 32px;
+    color: #6d707a;
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.thank-you-primary {
+    border-radius: 6px;
+    background: #21273d;
+    padding: 14px 25px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+}
+
+.thank-you-primary:hover { background: #de058a; }
+
+.thank-you-footer {
+    display: flex;
+    width: min(calc(100% - 48px), 1180px);
+    min-height: 72px;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    border-top: 1px solid #e8e8ea;
+    color: #888a92;
+    font-size: 11px;
+}
+
+.thank-you-footer p { margin: 0; }
+
+@media (max-width: 600px) {
+    .thank-you-header,
+    .thank-you-footer { width: calc(100% - 36px); }
+    .thank-you-header { min-height: 74px; }
+    .thank-you-brand img { width: 138px; }
+    .thank-you-main { padding: 36px 18px; }
+    .thank-you-card { padding: 50px 24px; }
+}

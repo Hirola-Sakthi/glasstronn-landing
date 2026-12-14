@@ -600,15 +600,7 @@
 
                         status.textContent = data.message || "Thank you! Your enquiry has been sent successfully.";
                         form.reset();
-                        if (form.classList.contains("lead-modal-form")) {
-                            window.setTimeout(() => {
-                                const leadModal = document.getElementById("lead-modal");
-                                if (leadModal) {
-                                    leadModal.hidden = true;
-                                    document.body.classList.remove("modal-open");
-                                }
-                            }, 1800);
-                        }
+                        window.location.assign("./thank-you.html");
                     } catch (error) {
                         status.textContent = error.message || "Failed to submit the form. Please try again.";
                     } finally {
